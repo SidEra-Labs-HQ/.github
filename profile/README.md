@@ -1,30 +1,34 @@
-SidEra Labs
+<p align="center">
+  <a href="https://sidera-labs-hq.github.io/"><img src="https://sidera-labs-hq.github.io/assets/brand/sidera-mark-192.png" alt="SidEra Labs" width="96"></a>
+</p>
 
-Engineering the Next Era of Intelligence.
+<h3 align="center">SidEra Labs</h3>
+<p align="center"><em>Engineering the Next Era of Intelligence.</em></p>
 
-SidEra Labs is an independent AI and technology research laboratory focused on developing intelligent software, advanced computing systems, and engineering solutions.
-
-We explore the intersection of artificial intelligence, software engineering, computer systems, and applied research to turn ambitious ideas into practical technology.
-
-Research & Development
-
-- Artificial Intelligence: Intelligent agents, machine learning, and AI-assisted systems.
-- Advanced Computing: Computer architecture, embedded systems, and hardware-software integration.
-- Software Engineering: Scalable applications, developer tools, and intelligent platforms.
-- Automation & Robotics: Autonomous systems, control systems, and engineering applications.
-- Applied Research: Experimental projects, technical investigations, and research-driven development.
-
-Our Approach
-
-We believe meaningful innovation comes from curiosity, rigorous experimentation, and engineering that solves real problems.
-
-Our work combines research, prototyping, development, and continuous improvement.
-
-Projects
-
-Explore our repositories to discover our ongoing experiments, software, and engineering projects.
+<p align="center">
+An independent engineering and research initiative making free, open-source tools that are useful with or without AI.<br>
+<a href="https://sidera-labs-hq.github.io/">Website</a> · <a href="https://sidera-labs-hq.github.io/projects/">Projects</a> · <a href="https://sidera-labs-hq.github.io/insights/">Insights</a>
+</p>
 
 ---
 
-SidEra Labs
-Engineering the Next Era of Intelligence.
+### Projects
+
+| Project | What it does | Get it |
+|---|---|---|
+| **[SidCheck](https://github.com/SidEra-Labs-HQ/sidcheck)** | Checks whether AI assistants can book, buy and contact on a website, and explains in plain words what to fix. No AI or API key needed. | `pip install sidcheck` |
+| **[SidGuard](https://github.com/SidEra-Labs-HQ/sidguard)** | A safety net for AI agents: database changes stay in a draft, payments and emails wait for approval, and you apply or discard the whole session. | [Install](https://github.com/SidEra-Labs-HQ/sidguard#install) |
+| **[SidFix](https://github.com/SidEra-Labs-HQ/sidfix)** | Paste an error, get the fix. Plain-English explanations from an offline database written by people who hit them first. | `cargo install sidfix` |
+| **[SidWeave](https://github.com/FlashSpeedie/SidWeave)** | A local, OpenAI-compatible service that picks models to fit your hardware, routes each request, and checks agents' tool calls. | [Quick start](https://github.com/FlashSpeedie/SidWeave#quick-start) |
+
+All are early prototypes, MIT licensed, and each README says what it doesn't do yet. More about each on the [projects page](https://sidera-labs-hq.github.io/projects/).
+
+### What we work on
+
+- **Agent systems:** tools that make AI agents safer and more useful, and help the rest of the web work with them.
+- **Developer tools:** small, dependable command-line tools that run offline.
+- **Applied research:** small, well-posed experiments that turn a hunch into evidence, including negative results.
+
+### How we work
+
+Pick a question, build the smallest thing that can answer it, measure the result, and publish what was found. Issues and pull requests are welcome on every project.
