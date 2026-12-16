@@ -7,7 +7,7 @@
 
 <p align="center">
 An independent engineering and research initiative making free, open-source tools that are useful with or without AI.<br>
-<a href="https://sidera-labs-hq.github.io/">Website</a> · <a href="https://sidera-labs-hq.github.io/projects/">Projects</a> · <a href="https://sidera-labs-hq.github.io/insights/">Insights</a>
+<a href="https://sidera-labs-hq.github.io/">Website</a> · <a href="https://sidera-labs-hq.github.io/projects/">Projects</a> · <a href="https://sidera-labs-hq.github.io/insights/">Insights</a> · <a href="https://sidera-labs-hq.github.io/contribute/">Contribute</a>
 </p>
 
 ---
@@ -34,4 +34,14 @@ All are early prototypes, MIT licensed, and each README says what it doesn't do 
 
 ### How we work
 
-Pick a question, build the smallest thing that can answer it, measure the result, and publish what was found. Issues and pull requests are welcome on every project.
+Pick a question, build the smallest thing that can answer it, measure the result, and publish what was found. 
+
+### Contribute
+
+Everything here is free and open source, and help is welcome on every project, whether you're fixing a typo or adding a feature.
+
+- **New here?** Start with a [`good first issue`](https://github.com/search?q=org%3ASidEra-Labs-HQ+label%3A%22good+first+issue%22+state%3Aopen&type=issues).
+- **Want something bigger?** Pick up a [`help wanted`](https://github.com/search?q=org%3ASidEra-Labs-HQ+label%3A%22help+wanted%22+state%3Aopen&type=issues) issue.
+- **Found a bug or have an idea?** Open an issue in the project's repository.
+
+Read the [contributing guide](https://github.com/SidEra-Labs-HQ/.github/blob/main/CONTRIBUTING.md) before your first pull request. If a project helps you, a star on its repository helps other people find it.

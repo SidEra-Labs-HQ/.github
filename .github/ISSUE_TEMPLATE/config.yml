@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: All SidEra Labs projects
+    url: https://sidera-labs-hq.github.io/projects/
+    about: What each project does, how to install it, and its known limits.
+  - name: How to contribute
+    url: https://sidera-labs-hq.github.io/contribute/
+    about: Where to start, and starter issues across every project.
