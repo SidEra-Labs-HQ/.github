@@ -16,12 +16,9 @@ An independent engineering and research initiative making free, open-source tool
 
 | Project | What it does | Get it |
 |---|---|---|
-| **[SidCheck](https://github.com/SidEra-Labs-HQ/sidcheck)** | Checks whether AI assistants can book, buy and contact on a website, and explains in plain words what to fix. No AI or API key needed. | `pip install sidcheck` |
-| **[SidDesk](https://github.com/SidEra-Labs-HQ/siddesk)** | A front desk for AI agents: a small business gets an agent-friendly page, an MCP server and llms.txt, so assistants can ask questions and send booking and quote requests to one inbox. | [Run it](https://github.com/SidEra-Labs-HQ/siddesk#run-it-yourself) |
 | **[SidProof](https://github.com/SidEra-Labs-HQ/sidproof)** | Does this MCP server actually work? Runs servers on real tasks with free local models, in a Docker sandbox, and publishes the results. | [Leaderboard](https://sidera-labs-hq.github.io/sidproof/) |
 | **[SidGlide](https://github.com/SidEra-Labs-HQ/sidglide)** | Tell your computer what to do: an agent that clicks and types for you on screen, using free NVIDIA Nemotron or a local model, and asks before risky steps. | [Setup](https://github.com/SidEra-Labs-HQ/sidglide#setup) |
 | **[SidGuard](https://github.com/SidEra-Labs-HQ/sidguard)** | A safety net for AI agents: database changes stay in a draft, payments and emails wait for approval, and you apply or discard the whole session. | [Install](https://github.com/SidEra-Labs-HQ/sidguard#install) |
-| **[SidFix](https://github.com/SidEra-Labs-HQ/sidfix)** | Paste an error, get the fix. Plain-English explanations from an offline database written by people who hit them first. | [Install](https://github.com/SidEra-Labs-HQ/sidfix#install) |
 | **[SidWeave](https://github.com/FlashSpeedie/SidWeave)** | A local, OpenAI-compatible service that picks models to fit your hardware, routes each request, and checks agents' tool calls. | [Quick start](https://github.com/FlashSpeedie/SidWeave#quick-start) |
 
 All are early prototypes, MIT licensed, and each README says what it doesn't do yet. More about each on the [projects page](https://sidera-labs-hq.github.io/projects/).
