@@ -6,3 +6,6 @@ contact_links:
   - name: How to contribute
     url: https://sidera-labs-hq.github.io/contribute/
     about: Where to start, and starter issues across every project.
+  - name: Join SidEra Labs or bring a project
+    url: https://github.com/SidEra-Labs-HQ/.github/blob/main/JOINING.md
+    about: Ask to become a member, or propose your own project for the organization.

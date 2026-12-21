@@ -42,4 +42,8 @@ Everything here is free and open source, and help is welcome on every project, w
 - **Want something bigger?** Pick up a [`help wanted`](https://github.com/search?q=org%3ASidEra-Labs-HQ+label%3A%22help+wanted%22+state%3Aopen&type=issues) issue.
 - **Found a bug or have an idea?** Open an issue in the project's repository.
 
+### Join SidEra Labs
+
+Want to help run the projects, or bring your own? Open a [join request](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=join_request.yml) or a [project proposal](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=project_proposal.yml). A maintainer replies on the issue. See [JOINING.md](https://github.com/SidEra-Labs-HQ/.github/blob/main/JOINING.md) for how it works.
+
 Read the [contributing guide](https://github.com/SidEra-Labs-HQ/.github/blob/main/CONTRIBUTING.md) before your first pull request. If a project helps you, a star on its repository helps other people find it.

@@ -1,0 +1,67 @@
+name: Propose a project
+description: Bring your own project into SidEra Labs, or propose a new one.
+title: "Project proposal: "
+labels: ["project-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SidEra Labs projects are free, open source and useful on their own. See [JOINING.md](https://github.com/SidEra-Labs-HQ/.github/blob/main/JOINING.md#bring-a-project) for what we look for.
+        You don't have to be a member to propose a project.
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: A link to the code, if it exists yet.
+      placeholder: https://github.com/you/your-project
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does and who it's for
+      description: The problem it solves, in plain words.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options:
+        - Idea, no code yet
+        - Prototype that runs
+        - Working and used by someone
+    validations:
+      required: true
+  - type: dropdown
+    id: move
+    attributes:
+      label: How should it join?
+      options:
+        - Transfer my existing repository to SidEra-Labs-HQ
+        - Start a new repository in SidEra-Labs-HQ
+        - Keep it in my account and list it on the SidEra Labs site
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licence
+      description: An OSI-approved open-source licence, such as MIT or Apache-2.0.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send
+      options:
+        - label: I wrote this project, or I have the right to bring it here, and it credits any code it's based on.
+          required: true
+        - label: It's free to use, with no paid service required for its main features.
+          required: true
+        - label: I'll maintain it (answer issues and review pull requests) for at least the next few months.
+          required: true
