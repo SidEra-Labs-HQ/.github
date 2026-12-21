@@ -5,13 +5,19 @@ Anyone can contribute to a SidEra Labs project without joining: fork a repositor
 
 ## Ask to join
 
+Joining is earned with real work. Pick one task from [JOIN_TASKS.md](JOIN_TASKS.md): each closes a gap where a
+competing project does better than ours, and each has a clear finish line. Small fixes are welcome as
+contributions, but they don't count toward joining.
+
 1. Open a [join request](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=join_request.yml). It's a
    public issue, so leave out your email and other personal details.
-2. A maintainer replies on the issue, usually within a week. We may ask about your work or suggest an issue to try
-   first. A merged pull request or two makes the decision easy.
-3. If you're accepted, GitHub emails you an invite to the organization. Accept it within 7 days.
+2. Name the task you'll take and how you'll do it. A maintainer replies on the issue, usually within a week, and
+   agrees the plan with you.
+3. Get the task, or a real, reviewable part of it, merged. That pull request is the decision: if it meets the
+   task's "Done when" list, you're in.
+4. If you're accepted, GitHub emails you an invite to the organization. Accept it within 7 days.
 
-We say no when we can't see any work yet, or when there's no project the person wants to work on. You're welcome
+We say no when there's no merged work on a join task yet, or the work only touches wording or formatting. You're welcome
 to ask again later.
 
 ## What members get

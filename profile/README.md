@@ -44,6 +44,6 @@ Everything here is free and open source, and help is welcome on every project, w
 
 ### Join SidEra Labs
 
-Want to help run the projects, or bring your own? Open a [join request](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=join_request.yml) or a [project proposal](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=project_proposal.yml). A maintainer replies on the issue. See [JOINING.md](https://github.com/SidEra-Labs-HQ/.github/blob/main/JOINING.md) for how it works.
+Want to help run the projects, or bring your own? Joining takes one real task from [JOIN_TASKS.md](https://github.com/SidEra-Labs-HQ/.github/blob/main/JOIN_TASKS.md), such as typing into fields without a screenshot in SidPilot or MySQL drafts in SidGuard, merged. Open a [join request](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=join_request.yml) or a [project proposal](https://github.com/SidEra-Labs-HQ/.github/issues/new?template=project_proposal.yml). A maintainer replies on the issue. See [JOINING.md](https://github.com/SidEra-Labs-HQ/.github/blob/main/JOINING.md) for how it works.
 
 Read the [contributing guide](https://github.com/SidEra-Labs-HQ/.github/blob/main/CONTRIBUTING.md) before your first pull request. If a project helps you, a star on its repository helps other people find it.
